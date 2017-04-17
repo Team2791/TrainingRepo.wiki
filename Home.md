@@ -5,3 +5,4 @@
 * GIT: [git-scm.com/downloads](git-scm.com/downloads) 
 * SmartCharts: [https://github.com/Nashoba-Robotics/SmartChart](https://github.com/Nashoba-Robotics/SmartChart) 
 * TrajectoryLib (download this repo and have it as project in eclipse): [https://github.com/Team2791/TrajectoryLib-254](https://github.com/Team2791/TrajectoryLib-254) 
+* Driver Station (for PC users): [http://www.ni.com/download/first-robotics-software-2015/5112/en/] (http://www.ni.com/download/first-robotics-software-2015/5112/en/)
